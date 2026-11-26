@@ -1,0 +1,1821 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chaveiro Jorge Ramalho - Serviços automotivos e residenciais em Piratininga, Niterói. Atendimento rápido, profissional e com avaliação 5.0 no Google. Ligue agora!" />
+  <meta name="keywords" content="chaveiro, chaveiro niterói, chaveiro piratininga, cópia de chaves, abertura de portas, chaveiro automotivo, chaveiro residencial" />
+  <meta name="author" content="Chaveiro Jorge Ramalho" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Chaveiro Jorge Ramalho - Segurança e Confiança em Niterói" />
+  <meta property="og:description" content="Serviços automotivos e residenciais com avaliação 5.0 ★ no Google. Atendimento profissional em Piratininga, Niterói." />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Chaveiro Jorge Ramalho" />
+
+  <title>Chaveiro Jorge Ramalho | Chaveiro em Piratininga - Niterói/RJ</title>
+
+  <!-- Favicon (SVG inline) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%230A1F44'/%3E%3Cpath d='M50 25 L50 75 M40 35 L60 35 M40 50 L60 50 M40 65 L60 65' stroke='%23FFB800' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Fontsource - Inter -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.0/index.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5.0.0/index.css" />
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    :root {
+      --color-primary: #FFB800;
+      --color-primary-dark: #E5A500;
+      --color-secondary: #0A1F44;
+      --color-secondary-light: #152A55;
+      --color-accent: #FF6B1A;
+      --color-accent-dark: #E55A0F;
+      --color-bg: #FFFFFF;
+      --color-bg-alt: #F7F9FC;
+      --color-bg-dark: #0A1F44;
+      --color-text: #1A2B4A;
+      --color-text-light: #5A6B8A;
+      --color-text-inverse: #FFFFFF;
+      --color-border: #E5EAF2;
+      --color-success: #22C55E;
+
+      --shadow-sm: 0 2px 8px rgba(10, 31, 68, 0.06);
+      --shadow-md: 0 8px 24px rgba(10, 31, 68, 0.10);
+      --shadow-lg: 0 16px 48px rgba(10, 31, 68, 0.15);
+      --shadow-glow: 0 0 40px rgba(255, 184, 0, 0.35);
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-full: 999px;
+
+      --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--color-text);
+      background: var(--color-bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--color-secondary);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ================= HEADER ================= */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      z-index: 1000;
+      transition: var(--transition);
+      border-bottom: 1px solid transparent;
+    }
+
+    .header.scrolled {
+      box-shadow: var(--shadow-sm);
+      border-bottom-color: var(--color-border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+      gap: 24px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--color-secondary);
+      transition: var(--transition);
+    }
+
+    .logo:hover { transform: translateY(-2px); }
+
+    .logo-icon {
+      width: 46px;
+      height: 46px;
+      background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-light));
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .logo-icon::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, transparent 40%, rgba(255, 184, 0, 0.2));
+    }
+
+    .logo-icon i {
+      color: var(--color-primary);
+      font-size: 1.4rem;
+      z-index: 1;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .logo-text strong {
+      font-size: 1rem;
+      color: var(--color-secondary);
+    }
+
+    .logo-text span {
+      font-size: 0.72rem;
+      color: var(--color-text-light);
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--color-text);
+      position: relative;
+      transition: var(--transition);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--color-primary);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover { color: var(--color-secondary); }
+    .nav-links a:hover::after { width: 100%; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 26px;
+      border-radius: var(--radius-full);
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      white-space: nowrap;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark));
+      color: white;
+      box-shadow: 0 6px 20px rgba(255, 107, 26, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 28px rgba(255, 107, 26, 0.45);
+    }
+
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      color: white;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 28px rgba(37, 211, 102, 0.45);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--color-secondary);
+      border: 2px solid var(--color-secondary);
+    }
+
+    .btn-outline:hover {
+      background: var(--color-secondary);
+      color: white;
+      transform: translateY(-3px);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.6rem;
+      color: var(--color-secondary);
+      cursor: pointer;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      padding: 140px 0 80px;
+      background:
+        radial-gradient(ellipse at top right, rgba(255, 184, 0, 0.08), transparent 50%),
+        radial-gradient(ellipse at bottom left, rgba(10, 31, 68, 0.05), transparent 50%),
+        linear-gradient(180deg, #FAFBFD 0%, #FFFFFF 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 20%;
+      right: -100px;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(255, 184, 0, 0.15), transparent 70%);
+      border-radius: 50%;
+      filter: blur(40px);
+      z-index: 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      background: rgba(255, 184, 0, 0.12);
+      color: var(--color-primary-dark);
+      border-radius: var(--radius-full);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      border: 1px solid rgba(255, 184, 0, 0.25);
+    }
+
+    .hero-badge i { color: var(--color-primary); }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 .highlight {
+      background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      position: relative;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--color-text-light);
+      margin-bottom: 32px;
+      max-width: 540px;
+    }
+
+    .hero-cta {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .stat {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stat-number {
+      font-family: 'Poppins', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--color-secondary);
+      line-height: 1;
+    }
+
+    .stat-number i {
+      color: var(--color-primary);
+      font-size: 1.5rem;
+      margin-right: 4px;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--color-text-light);
+      margin-top: 4px;
+    }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+    }
+
+    .hero-card-icon {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-light));
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-card-icon i {
+      font-size: 2.4rem;
+      color: var(--color-primary);
+    }
+
+    .hero-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    .hero-card p {
+      font-size: 0.95rem;
+      color: var(--color-text-light);
+      margin-bottom: 20px;
+    }
+
+    .hero-card-features {
+      list-style: none;
+    }
+
+    .hero-card-features li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 0;
+      font-size: 0.92rem;
+      color: var(--color-text);
+    }
+
+    .hero-card-features i {
+      color: var(--color-success);
+      font-size: 0.9rem;
+    }
+
+    .floating-badge {
+      position: absolute;
+      background: white;
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .floating-badge.top {
+      top: -20px;
+      right: -20px;
+      color: var(--color-secondary);
+    }
+
+    .floating-badge.bottom {
+      bottom: -20px;
+      left: -20px;
+      color: var(--color-success);
+      animation-delay: 2s;
+    }
+
+    .floating-badge i {
+      font-size: 1.2rem;
+    }
+
+    .floating-badge.top i { color: var(--color-primary); }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* ================= SECTIONS ================= */
+    section {
+      padding: 90px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 60px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      padding: 6px 16px;
+      background: rgba(255, 184, 0, 0.12);
+      color: var(--color-primary-dark);
+      border-radius: var(--radius-full);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .section-header p {
+      color: var(--color-text-light);
+      font-size: 1.05rem;
+    }
+
+    /* ================= BENEFITS ================= */
+    .benefits {
+      background: var(--color-bg-alt);
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 28px;
+    }
+
+    .benefit-card {
+      background: white;
+      padding: 36px 28px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--color-border);
+    }
+
+    .benefit-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: var(--transition);
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+      border-color: transparent;
+    }
+
+    .benefit-card:hover::before { transform: scaleX(1); }
+
+    .benefit-icon {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-light));
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      transition: var(--transition);
+    }
+
+    .benefit-card:hover .benefit-icon {
+      transform: rotate(-8deg) scale(1.05);
+      background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    }
+
+    .benefit-icon i {
+      font-size: 1.6rem;
+      color: var(--color-primary);
+      transition: var(--transition);
+    }
+
+    .benefit-card:hover .benefit-icon i { color: white; }
+
+    .benefit-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .benefit-card p {
+      color: var(--color-text-light);
+      font-size: 0.95rem;
+    }
+
+    /* ================= ABOUT ================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-visual {
+      position: relative;
+    }
+
+    .about-image {
+      background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-light));
+      border-radius: var(--radius-lg);
+      padding: 60px 40px;
+      color: white;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .about-image::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255, 184, 0, 0.15), transparent 40%);
+    }
+
+    .about-image-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .about-image i.big {
+      font-size: 5rem;
+      color: var(--color-primary);
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .about-image h3 {
+      color: white;
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+    }
+
+    .about-image p {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 1rem;
+    }
+
+    .about-text h2 {
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      margin-bottom: 20px;
+    }
+
+    .about-text > p {
+      color: var(--color-text-light);
+      margin-bottom: 20px;
+      font-size: 1.02rem;
+    }
+
+    .about-features {
+      list-style: none;
+      margin: 24px 0;
+    }
+
+    .about-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 12px 0;
+    }
+
+    .about-features i {
+      width: 32px;
+      height: 32px;
+      background: rgba(255, 184, 0, 0.15);
+      color: var(--color-primary-dark);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.9rem;
+    }
+
+    .about-features strong {
+      display: block;
+      color: var(--color-secondary);
+      margin-bottom: 2px;
+    }
+
+    .about-features span {
+      color: var(--color-text-light);
+      font-size: 0.92rem;
+    }
+
+    /* ================= SERVICES ================= */
+    .services {
+      background: var(--color-bg-alt);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      border: 1px solid var(--color-border);
+      cursor: pointer;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .service-image {
+      height: 180px;
+      background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-light));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-image::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 184, 0, 0.2), transparent 60%);
+    }
+
+    .service-image i {
+      font-size: 4rem;
+      color: var(--color-primary);
+      z-index: 1;
+      transition: var(--transition);
+    }
+
+    .service-card:hover .service-image i {
+      transform: scale(1.15) rotate(-5deg);
+    }
+
+    .service-content {
+      padding: 24px;
+    }
+
+    .service-content h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .service-content p {
+      color: var(--color-text-light);
+      font-size: 0.93rem;
+      margin-bottom: 16px;
+    }
+
+    .service-link {
+      color: var(--color-accent);
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: var(--transition);
+    }
+
+    .service-link:hover { gap: 12px; }
+
+    /* ================= TESTIMONIALS ================= */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .testimonial-card {
+      background: white;
+      padding: 32px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .testimonial-card::before {
+      content: '"';
+      position: absolute;
+      top: 10px;
+      right: 24px;
+      font-family: 'Poppins', serif;
+      font-size: 5rem;
+      color: var(--color-primary);
+      opacity: 0.15;
+      line-height: 1;
+    }
+
+    .testimonial-stars {
+      color: var(--color-primary);
+      margin-bottom: 14px;
+      font-size: 0.95rem;
+    }
+
+    .testimonial-text {
+      color: var(--color-text);
+      font-size: 0.98rem;
+      margin-bottom: 20px;
+      font-style: italic;
+      line-height: 1.7;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .author-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .author-info strong {
+      display: block;
+      color: var(--color-secondary);
+      font-size: 0.95rem;
+    }
+
+    .author-info span {
+      color: var(--color-text-light);
+      font-size: 0.82rem;
+    }
+
+    /* ================= LOCATION ================= */
+    .location {
+      background: var(--color-bg-alt);
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 40px;
+      align-items: stretch;
+    }
+
+    .location-info {
+      background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-light));
+      padding: 40px;
+      border-radius: var(--radius-lg);
+      color: white;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .location-info::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      right: -30%;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(255, 184, 0, 0.2), transparent 60%);
+    }
+
+    .location-info > * { position: relative; z-index: 1; }
+
+    .location-info h3 {
+      color: white;
+      font-size: 1.6rem;
+      margin-bottom: 24px;
+    }
+
+    .location-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .location-item:last-child { border-bottom: none; }
+
+    .location-item i {
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 184, 0, 0.2);
+      color: var(--color-primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1rem;
+    }
+
+    .location-item strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.95rem;
+    }
+
+    .location-item span, .location-item a {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+
+    .location-item a:hover { color: var(--color-primary); }
+
+    .location-map {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      min-height: 420px;
+    }
+
+    .location-map iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      border: 0;
+      display: block;
+    }
+
+    /* ================= CTA SECTION ================= */
+    .cta-section {
+      background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-light));
+      color: white;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 50%, rgba(255, 184, 0, 0.15), transparent 40%),
+        radial-gradient(circle at 80% 50%, rgba(255, 107, 26, 0.15), transparent 40%);
+    }
+
+    .cta-content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .cta-content h2 {
+      color: white;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      margin-bottom: 16px;
+    }
+
+    .cta-content p {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 1.1rem;
+      margin-bottom: 32px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* ================= FOOTER ================= */
+    .footer {
+      background: #060F24;
+      color: rgba(255, 255, 255, 0.75);
+      padding: 70px 0 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 40px;
+      margin-bottom: 50px;
+    }
+
+    .footer-brand .logo {
+      color: white;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand .logo-text strong { color: white; }
+    .footer-brand .logo-text span { color: rgba(255, 255, 255, 0.6); }
+
+    .footer-brand p {
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-links a {
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      transition: var(--transition);
+      font-size: 1rem;
+    }
+
+    .social-links a:hover {
+      background: var(--color-primary);
+      color: var(--color-secondary);
+      transform: translateY(-3px);
+    }
+
+    .footer-col h4 {
+      color: white;
+      font-size: 1.05rem;
+      margin-bottom: 20px;
+      position: relative;
+      padding-bottom: 10px;
+    }
+
+    .footer-col h4::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 30px;
+      height: 2px;
+      background: var(--color-primary);
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-col ul a {
+      font-size: 0.92rem;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-col ul a:hover {
+      color: var(--color-primary);
+      transform: translateX(4px);
+    }
+
+    .footer-col ul a i {
+      font-size: 0.85rem;
+      color: var(--color-primary);
+    }
+
+    .footer-contact li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+    }
+
+    .footer-contact i {
+      color: var(--color-primary);
+      margin-top: 4px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 24px 0;
+      text-align: center;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    .footer-bottom strong { color: var(--color-primary); }
+
+    /* ================= WHATSAPP FLOAT ================= */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 62px;
+      height: 62px;
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.8rem;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.45);
+      z-index: 999;
+      transition: var(--transition);
+      animation: pulse 2s infinite;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      box-shadow: 0 12px 32px rgba(37, 211, 102, 0.6);
+    }
+
+    .whatsapp-float::before {
+      content: '';
+      position: absolute;
+      inset: -6px;
+      border-radius: 50%;
+      border: 2px solid #25D366;
+      opacity: 0;
+      animation: ring 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 8px 24px rgba(37, 211, 102, 0.45); }
+      50% { box-shadow: 0 8px 24px rgba(37, 211, 102, 0.7), 0 0 0 12px rgba(37, 211, 102, 0); }
+    }
+
+    @keyframes ring {
+      0% { transform: scale(0.9); opacity: 0.8; }
+      100% { transform: scale(1.4); opacity: 0; }
+    }
+
+    /* ================= ANIMATIONS ================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 992px) {
+      .hero-grid, .about-grid, .location-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero-visual { order: -1; }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 60px 0; }
+
+      .nav-links {
+        position: fixed;
+        top: 78px;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        padding: 24px;
+        gap: 18px;
+        box-shadow: var(--shadow-md);
+        transform: translateY(-120%);
+        transition: var(--transition);
+        border-bottom: 1px solid var(--color-border);
+      }
+
+      .nav-links.active { transform: translateY(0); }
+
+      .menu-toggle { display: block; }
+
+      .nav-cta-desktop { display: none; }
+
+      .hero { padding: 110px 0 60px; }
+
+      .hero-stats { gap: 24px; }
+      .stat-number { font-size: 1.6rem; }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .floating-badge { display: none; }
+
+      .whatsapp-float {
+        width: 56px;
+        height: 56px;
+        font-size: 1.6rem;
+        bottom: 18px;
+        right: 18px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-cta { flex-direction: column; }
+      .hero-cta .btn { width: 100%; justify-content: center; }
+      .cta-buttons { flex-direction: column; }
+      .cta-buttons .btn { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="#home" class="logo">
+          <div class="logo-icon">
+            <i class="fa-solid fa-key"></i>
+          </div>
+          <div class="logo-text">
+            <strong>Chaveiro Jorge Ramalho</strong>
+            <span>Segurança & Confiança</span>
+          </div>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#beneficios">Diferenciais</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#depoimentos">Avaliações</a></li>
+          <li><a href="#localizacao">Contato</a></li>
+        </ul>
+
+        <a href="https://wa.me/5521964104013?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" class="btn btn-whatsapp nav-cta-desktop">
+          <i class="fa-brands fa-whatsapp"></i>
+          Fale Conosco
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content reveal">
+            <div class="hero-badge">
+              <i class="fa-solid fa-star"></i>
+              Avaliação 5.0 ★ no Google • 63 avaliações
+            </div>
+            <h1>Suas chaves em <span class="highlight">boas mãos</span>, sua segurança em primeiro lugar.</h1>
+            <p>Serviços automotivos e residenciais com qualidade, rapidez e o atendimento de confiança que você merece em Piratininga, Niterói.</p>
+
+            <div class="hero-cta">
+              <a href="https://wa.me/5521964104013?text=Ol%C3%A1!%20Preciso%20de%20um%20servi%C3%A7o%20de%20chaveiro." target="_blank" class="btn btn-primary">
+                <i class="fa-brands fa-whatsapp"></i>
+                Solicitar Atendimento
+              </a>
+              <a href="#servicos" class="btn btn-outline">
+                Ver Serviços
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat">
+                <div class="stat-number"><i class="fa-solid fa-star"></i>5.0</div>
+                <div class="stat-label">Avaliação Google</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">63+</div>
+                <div class="stat-label">Clientes satisfeitos</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Comprometimento</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal reveal-delay-2">
+            <div class="hero-card">
+              <div class="floating-badge top">
+                <i class="fa-solid fa-shield-halved"></i>
+                Serviço Garantido
+              </div>
+              <div class="floating-badge bottom">
+                <i class="fa-solid fa-circle-check"></i>
+                Atendimento ágil
+              </div>
+
+              <div class="hero-card-icon">
+                <i class="fa-solid fa-key"></i>
+              </div>
+              <h3>Atendimento Profissional</h3>
+              <p>Soluções completas em chaveiro para você e seu veículo, com agilidade e total segurança.</p>
+
+              <ul class="hero-card-features">
+                <li><i class="fa-solid fa-check"></i> Cópia de chaves residenciais e automotivas</li>
+                <li><i class="fa-solid fa-check"></i> Abertura de portas e carros</li>
+                <li><i class="fa-solid fa-check"></i> Troca e instalação de fechaduras</li>
+                <li><i class="fa-solid fa-check"></i> Estacionamento gratuito na rua</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits" id="beneficios">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Por que nos escolher</span>
+          <h2>Diferenciais que fazem a diferença</h2>
+          <p>Combinamos experiência, agilidade e atendimento humanizado para entregar o melhor serviço de chaveiro da região.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card reveal reveal-delay-1">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <h3>Atendimento Rápido</h3>
+            <p>Resposta imediata pelo WhatsApp e solução ágil para suas necessidades, sem enrolação.</p>
+          </article>
+
+          <article class="benefit-card reveal reveal-delay-2">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>Segurança Total</h3>
+            <p>Trabalhamos com equipamentos de ponta e técnicas modernas para garantir total segurança.</p>
+          </article>
+
+          <article class="benefit-card reveal reveal-delay-3">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <h3>Nota 5.0 no Google</h3>
+            <p>Reconhecimento dos nossos clientes com avaliação máxima e mais de 63 comentários positivos.</p>
+          </article>
+
+          <article class="benefit-card reveal reveal-delay-4">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-handshake"></i>
+            </div>
+            <h3>Confiança e Honestidade</h3>
+            <p>Preços justos, transparência total e compromisso com a sua satisfação em cada serviço.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="sobre">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-image">
+              <div class="about-image-content">
+                <i class="fa-solid fa-key big"></i>
+                <h3>Tradição & Excelência</h3>
+                <p>Anos de experiência no segmento automotivo e residencial, construindo uma reputação sólida baseada na confiança dos nossos clientes.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text reveal reveal-delay-2">
+            <span class="section-tag">Sobre nós</span>
+            <h2>Seu chaveiro de confiança em Niterói</h2>
+            <p>O <strong>Chaveiro Jorge Ramalho</strong> é referência em serviços automotivos e residenciais em Piratininga. Nossa missão é oferecer soluções rápidas, seguras e eficientes para todas as suas necessidades relacionadas a chaves, fechaduras e segurança.</p>
+            <p>Com atendimento personalizado e profissionais qualificados, transformamos cada serviço em uma experiência tranquila e satisfatória.</p>
+
+            <ul class="about-features">
+              <li>
+                <i class="fa-solid fa-check"></i>
+                <div>
+                  <strong>Profissionais Qualificados</strong>
+                  <span>Equipe experiente e treinada para todos os tipos de serviço.</span>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-check"></i>
+                <div>
+                  <strong>Equipamentos Modernos</strong>
+                  <span>Tecnologia de ponta para cópias e serviços precisos.</span>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-check"></i>
+                <div>
+                  <strong>Atendimento Local</strong>
+                  <span>Localizados em Piratininga, atendendo toda região de Niterói.</span>
+                </div>
+              </li>
+            </ul>
+
+            <a href="https://wa.me/5521964104013?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os." target="_blank" class="btn btn-primary">
+              <i class="fa-brands fa-whatsapp"></i>
+              Fale com um especialista
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="servicos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Nossos Serviços</span>
+          <h2>Soluções completas para você</h2>
+          <p>Oferecemos uma ampla gama de serviços para atender todas as suas necessidades em chaveiro automotivo e residencial.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-image">
+              <i class="fa-solid fa-house-chimney"></i>
+            </div>
+            <div class="service-content">
+              <h3>Chaveiro Residencial</h3>
+              <p>Cópia de chaves, troca de fechaduras, instalação de cilindros e soluções completas para sua casa ou apartamento.</p>
+              <a href="https://wa.me/5521964104013?text=Ol%C3%A1!%20Preciso%20de%20servi%C3%A7o%20residencial." target="_blank" class="service-link">
+                Saiba mais <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-image">
+              <i class="fa-solid fa-car"></i>
+            </div>
+            <div class="service-content">
+              <h3>Chaveiro Automotivo</h3>
+              <p>Cópia de chaves de carros, abertura de veículos, codificação de chaves canivete e serviços especializados.</p>
+              <a href="https://wa.me/5521964104013?text=Ol%C3%A1!%20Preciso%20de%20servi%C3%A7o%20automotivo." target="_blank" class="service-link">
+                Saiba mais <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-3">
+            <div class="service-image">
+              <i class="fa-solid fa-lock"></i>
+            </div>
+            <div class="service-content">
+              <h3>Abertura de Portas</h3>
+              <p>Ficou trancado para fora? Realizamos abertura de portas residenciais, comerciais e de veículos com segurança.</p>
+              <a href="https://wa.me/5521964104013?text=Ol%C3%A1!%20Preciso%20abrir%20uma%20porta." target="_blank" class="service-link">
+                Saiba mais <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-4">
+            <div class="service-image">
+              <i class="fa-solid fa-key"></i>
+            </div>
+            <div class="service-content">
+              <h3>Cópia de Chaves</h3>
+              <p>Cópias precisas de chaves residenciais, automotivas, tetra e especiais com equipamentos de alta qualidade.</p>
+              <a href="https://wa.me/5521964104013?text=Ol%C3%A1!%20Quero%20fazer%20c%C3%B3pia%20de%20chave." target="_blank" class="service-link">
+                Saiba mais <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-image">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+            <div class="service-content">
+              <h3>Instalação de Fechaduras</h3>
+              <p>Instalação e troca de fechaduras residenciais e comerciais, com produtos de qualidade e garantia de serviço.</p>
+              <a href="https://wa.me/5521964104013?text=Ol%C3%A1!%20Preciso%20instalar%20uma%20fechadura." target="_blank" class="service-link">
+                Saiba mais <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-image">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <div class="service-content">
+              <h3>Chaves Codificadas</h3>
+              <p>Programação e codificação de chaves eletrônicas e canivete para diversos modelos de veículos.</p>
+              <a href="https://wa.me/5521964104013?text=Ol%C3%A1!%20Preciso%20de%20uma%20chave%20codificada." target="_blank" class="service-link">
+                Saiba mais <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="depoimentos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Avaliações</span>
+          <h2>O que nossos clientes dizem</h2>
+          <p>Mais de 63 avaliações positivas no Google Maps com nota máxima. Confira alguns depoimentos reais.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal reveal-delay-1">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Atendimento excelente! Fiz a cópia da chave do carro e fiquei impressionado com a rapidez e qualidade. Super recomendo o trabalho do Jorge."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">MC</div>
+              <div class="author-info">
+                <strong>Mariana Costa</strong>
+                <span>Cliente Google</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal reveal-delay-2">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Profissional de confiança! Trocou todas as fechaduras da minha casa com muita competência. Preço justo e serviço impecável. Nota 10!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RS</div>
+              <div class="author-info">
+                <strong>Ricardo Santos</strong>
+                <span>Cliente Google</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal reveal-delay-3">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Fiquei trancado para fora de casa e o Jorge me atendeu rapidamente. Serviço feito com cuidado e profissionalismo. Melhor chaveiro da região!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AF</div>
+              <div class="author-info">
+                <strong>Ana Ferreira</strong>
+                <span>Cliente Google</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="location" id="localizacao">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Localização</span>
+          <h2>Venha nos visitar</h2>
+          <p>Estamos localizados em Piratininga, Niterói, com fácil acesso e estacionamento gratuito na rua.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-info reveal">
+            <h3>Informações de Contato</h3>
+
+            <div class="location-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Endereço</strong>
+                <span>R. Atila Nunes, 668 - Loja 102<br>Piratininga, Niterói - RJ<br>CEP: 24350-490</span>
+              </div>
+            </div>
+
+            <div class="location-item">
+              <i class="fa-brands fa-whatsapp"></i>
+              <div>
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/5521964104013" target="_blank">(21) 96410-4013</a>
+              </div>
+            </div>
+
+            <div class="location-item">
+              <i class="fa-solid fa-clock"></i>
+              <div>
+                <strong>Horário de Funcionamento</strong>
+                <span>Segunda a Sexta: 08:00 às 18:00<br>Sábado e Domingo: Fechado</span>
+              </div>
+            </div>
+
+            <div class="location-item">
+              <i class="fa-solid fa-car"></i>
+              <div>
+                <strong>Estacionamento</strong>
+                <span>Estacionamento gratuito na rua</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="location-map reveal reveal-delay-2">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.8!2d-43.0580716!3d-22.9468833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sChaveiro+Jorge+Ramalho!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localização Chaveiro Jorge Ramalho"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-content reveal">
+          <h2>Precisa de um chaveiro agora?</h2>
+          <p>Entre em contato pelo WhatsApp e receba atendimento rápido e profissional. Estamos prontos para te ajudar!</p>
+          <div class="cta-buttons">
+            <a href="https://wa.me/5521964104013?text=Ol%C3%A1!%20Preciso%20de%20um%20chaveiro%20com%20urg%C3%AAncia." target="_blank" class="btn btn-whatsapp">
+              <i class="fa-brands fa-whatsapp"></i>
+              Chamar no WhatsApp
+            </a>
+            <a href="tel:+5521964104013" class="btn btn-primary" style="background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));">
+              <i class="fa-solid fa-phone"></i>
+              (21) 96410-4013
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <div class="logo-icon">
+              <i class="fa-solid fa-key"></i>
+            </div>
+            <div class="logo-text">
+              <strong>Chaveiro Jorge Ramalho</strong>
+              <span>Segurança & Confiança</span>
+            </div>
+          </a>
+          <p>Referência em serviços automotivos e residenciais em Piratininga, Niterói. Qualidade, rapidez e confiança em cada atendimento.</p>
+          <div class="social-links">
+            <a href="https://www.google.com/maps/place/Chaveiro+Jorge+Ramalho/@-22.9468833,-43.0580716,17z" target="_blank" aria-label="Google Maps">
+              <i class="fa-brands fa-google"></i>
+            </a>
+            <a href="https://wa.me/5521964104013" target="_blank" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="tel:+5521964104013" aria-label="Telefone">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#beneficios">Diferenciais</a></li>
+            <li><a href="#sobre">Sobre Nós</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#depoimentos">Avaliações</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> Chaveiro Residencial</a></li>
+            <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> Chaveiro Automotivo</a></li>
+            <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> Abertura de Portas</a></li>
+            <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> Cópia de Chaves</a></li>
+            <li><a href="#servicos"><i class="fa-solid fa-angle-right"></i> Chaves Codificadas</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul class="footer-contact">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>R. Atila Nunes, 668 - Lj 102<br>Piratininga, Niterói - RJ</span>
+            </li>
+            <li>
+              <i class="fa-brands fa-whatsapp"></i>
+              <a href="https://wa.me/5521964104013" target="_blank">(21) 96410-4013</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-clock"></i>
+              <span>Seg a Sex: 08h às 18h</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 <strong>Chaveiro Jorge Ramalho</strong>. Todos os direitos reservados. | Desenvolvido com dedicação.
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/5521964104013?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" class="whatsapp-float" aria-label="Fale conosco no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    // Header scroll effect
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 30) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    const toggleIcon = menuToggle.querySelector('i');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      if (navLinks.classList.contains('active')) {
+        toggleIcon.className = 'fa-solid fa-xmark';
+      } else {
+        toggleIcon.className = 'fa-solid fa-bars';
+      }
+    });
+
+    // Close mobile menu on link click
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        toggleIcon.className = 'fa-solid fa-bars';
+      });
+    });
+
+    // Intersection Observer for reveal animations
+    const observerOptions = {
+      threshold: 0.12,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
